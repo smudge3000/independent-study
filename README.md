@@ -5,6 +5,9 @@ A compact, library-first independent study catalogue for art history, visual cul
 ## Use
 Open `index.html` locally or use GitHub Pages (Settings → Pages → Deploy from a branch → `main` / `(root)`). GitHub Free requires a public repository for Pages. No package installation or API keys required.
 
+## Appearance
+- The site now opens in a dark theme with charcoal surfaces, light text and accessible blue links.
+
 ## Contents
 - 71 books
 - 60 course listings and leads
